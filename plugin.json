@@ -1,0 +1,12 @@
+{
+  "id": "wishlist-sync",
+  "name": "社区愿望单同步",
+  "version": "0.1.0-beta.1",
+  "description": "同步社区账号关注与愿望单列表，支持在本地与 Steam 愿望单交叉对比。",
+  "executable": "wishlist-sync.exe",
+  "capabilities": [
+    "wishlist"
+  ],
+  "author": "GLoradi",
+  "homepage": "https://github.com/GLoradi/wishlist-sync"
+}
